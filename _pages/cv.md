@@ -7,6 +7,10 @@ redirect_from:
   - /resume
 ---
 
+<style>
+.page__content h1 { margin-top: 2.2em; }
+</style>
+
 Experience
 ======
 * **Data Science Expert**, Mercor (current)
@@ -29,4 +33,3 @@ Certifications
 ======
 * IBM Data Science Professional Certificate (Coursera)
 * Advanced Deep Learning with PyTorch (Coursera)
-* Microsoft data analyst certification (SQL)

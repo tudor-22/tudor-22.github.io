@@ -8,6 +8,7 @@ redirect_from:
 ---
 
 <style>
+.page__content h1 { margin-top: 2.2em; }
 .projects-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1em 1em; margin-top: 0.8em; }
 @media (max-width: 900px) { .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .project-card { display: flex; flex-direction: column; text-decoration: none !important; color: inherit !important; }
@@ -69,4 +70,3 @@ Certifications
 ======
 * [IBM Data Science Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-science) (Coursera)
 * [Advanced Deep Learning with PyTorch](https://www.coursera.org/learn/advanced-deep-learning-with-pytorch) (Coursera)
-* Microsoft data analyst certification (SQL)
