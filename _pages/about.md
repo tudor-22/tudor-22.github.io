@@ -34,6 +34,16 @@ Featured ML projects
     <span class="project-card__title">PrismMLX</span>
     <span class="project-card__meta">MLX inference · 2026</span>
   </a>
+  <a class="project-card" href="https://huggingface.co/collections/tudor-iustin22/prism-dynamic-20" target="_blank" rel="noopener">
+    <span class="project-card__media"><img src="/images/projects/Prism-Dynamic-2.png" alt="Prism Dynamic 2.0" loading="lazy" /></span>
+    <span class="project-card__title">Prism Dynamic 2.0</span>
+    <span class="project-card__meta">GGUF quants · Hugging Face</span>
+  </a>
+  <a class="project-card" href="https://huggingface.co/collections/tudor-iustin22/prism-20-mlx-quants" target="_blank" rel="noopener">
+    <span class="project-card__media"><img src="/images/projects/Prism-2-MLX-Quants.png" alt="Prism 2.0 MLX Quants" loading="lazy" /></span>
+    <span class="project-card__title">Prism 2.0 MLX Quants</span>
+    <span class="project-card__meta">MLX quants · Hugging Face</span>
+  </a>
   <a class="project-card" href="https://github.com/tudor-22/MetalML" target="_blank" rel="noopener">
     <span class="project-card__media"><img src="/images/projects/MetalML.png" alt="MetalML" loading="lazy" /></span>
     <span class="project-card__title">MetalML</span>
