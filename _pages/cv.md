@@ -20,7 +20,6 @@ Experience
 Education
 ======
 * [MSc Artificial Intelligence](https://www.udacity.com/masters-artificial-intelligence), Udacity Institute of AI & Technology x Woolf, in progress
-* MIT MicroMasters Program in Statistics and Data Science, 2025 to present
 * BSc Computer Science (Artificial Intelligence), 2022 to 2025
   * Dissertation: Autonomous Car Simulation with ROS 2 and Gazebo
 
