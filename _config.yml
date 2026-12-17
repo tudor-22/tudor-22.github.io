@@ -26,9 +26,9 @@ author:
   avatar           : "profile.png"
   name             : "Iustin Tudor"
   pronouns         : # example: "she/her"  
-  bio              : "Data Scientist"
+  bio              : "Data Scientist at Mercor"
   location         : "London, UK"
-  employer         : "Mercor"
+  employer         : 
   uri              : "https://www.tudoriustin.com"
   email            :  
 
