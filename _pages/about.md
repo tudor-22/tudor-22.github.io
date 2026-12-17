@@ -21,7 +21,7 @@ redirect_from:
 
 Hello!
 
-I'm an applied AI engineer based in London. I work as an Applied AI Engineer at [Mercor](https://www.mercor.com) and I'm studying the [MIT MicroMasters Program in Statistics and Data Science](https://micromasters.mit.edu/ds/). Before that I spent a year as an AI Engineer at BRD in Romania and was an AI Engineer Intern at Michal Blance.
+I'm an Applied AI Engineer at [Mercor](https://www.mercor.com), based in London, and I'm studying the [MIT MicroMasters Program in Statistics and Data Science](https://micromasters.mit.edu/ds/). Before that I spent a year as an AI Engineer at BRD in Romania and was an AI Engineer Intern at Michal Blance.
 
 I like building ML that runs fast on real hardware, from GPU-accelerated scikit-learn to local LLM inference on Apple silicon.
 
