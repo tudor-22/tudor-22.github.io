@@ -7,58 +7,26 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+Experience
+======
+* **Data Science Expert**, Mercor (current)
+* **Data Scientist**, BRD, Romania (1 year)
+* **Data Science Intern**, UK
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* MIT MicroMasters Program in Statistics and Data Science, 2025 to present
+* BSc Computer Science (Artificial Intelligence), 2022 to 2025
+  * Dissertation: Autonomous Car Simulation with ROS 2 and Gazebo
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Python, PyTorch, scikit-learn, SQL
+* Statistics, machine learning, deep learning
+* MLX and Metal on Apple silicon
 
-Publications
+Certifications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+* IBM Data Science Professional Certificate (Coursera)
+* Advanced Deep Learning with PyTorch (Coursera)
+* Microsoft data analyst certification (SQL)
