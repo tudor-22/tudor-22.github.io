@@ -21,7 +21,7 @@ redirect_from:
 
 Hello!
 
-I'm an Applied AI Engineer at [Mercor](https://www.mercor.com), based in London, and I'm studying the [MIT MicroMasters Program in Statistics and Data Science](https://micromasters.mit.edu/ds/). Before that I spent a year as an AI Engineer at BRD in Romania and was an AI Engineer Intern at Michal Blance.
+I'm an Applied AI Engineer at [Mercor](https://www.mercor.com), based in London, and I'm studying for an [MSc in Artificial Intelligence](https://www.udacity.com/masters-artificial-intelligence) at the Udacity Institute of AI & Technology x Woolf, alongside the [MIT MicroMasters Program in Statistics and Data Science](https://micromasters.mit.edu/ds/). Before that I spent a year as an AI Engineer at BRD in Romania and was an AI Engineer Intern at Michal Blance.
 
 I like building ML that runs fast on real hardware, from GPU-accelerated scikit-learn to local LLM inference on Apple silicon.
 
@@ -73,6 +73,7 @@ Featured ML projects
 
 Education
 ======
+* [MSc Artificial Intelligence](https://www.udacity.com/masters-artificial-intelligence), Udacity Institute of AI & Technology x Woolf, in progress
 * MIT MicroMasters Program in Statistics and Data Science, 2025 to present
 * BSc Computer Science (Artificial Intelligence), 2022 to 2025
 
