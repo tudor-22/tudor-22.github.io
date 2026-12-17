@@ -1,11 +1,24 @@
 ---
 permalink: /
-title: "Hello!"
+title: ""
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
+
+<style>
+.projects-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1em 1em; margin-top: 0.8em; }
+@media (max-width: 900px) { .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.project-card { display: flex; flex-direction: column; text-decoration: none !important; color: inherit !important; }
+.project-card__media { display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 6px; border: 1px solid #e5e5e5; background: #f6f8fa; }
+.project-card__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .2s ease; }
+.project-card:hover .project-card__media img { transform: scale(1.04); }
+.project-card__title { font-weight: 600; font-size: 0.8em; margin-top: 0.5em; line-height: 1.3; }
+.project-card__meta { font-size: 0.7em; color: #6a737d; }
+</style>
+
+Hello!
 
 I'm a data scientist based in London. I work as a Data Science Expert at [Mercor](https://www.mercor.com) and I'm studying the [MIT MicroMasters Program in Statistics and Data Science](https://micromasters.mit.edu/ds/). Before that I spent a year as a Data Scientist at BRD in Romania and did a data science internship in the UK.
 
@@ -14,23 +27,38 @@ I like building ML that runs fast on real hardware, from GPU-accelerated scikit-
 Featured ML projects
 ======
 
-**[PrismMLX](https://github.com/tudor-22/PrismMLX)**
-High-throughput MLX inference engine for Apple silicon, with exact speculative decoding, Hugging Face model loading, quantized models and a local OpenAI-compatible API.
-
-**[MetalML](https://github.com/tudor-22/MetalML)**
-Metal GPU acceleration for scikit-learn on Mac. A drop-in sklearn API (fit, predict, transform) for KMeans, Ridge, PCA, SVMs, kNN, Naive Bayes and random forests, with automatic CPU fallback.
-
-**[Student Depression MLP](https://github.com/tudor-22/Student-Depression-MLP)**
-Tabular MLP for classifying student depression status, with an ablation showing how much of the signal comes from an outcome-adjacent feature.
-
-**[Hybrid SVM-CNN Digit Classifier](https://github.com/tudor-22/Hybrid_SVM-CNN_Classifier_For_Handwritten_Digit_Recognition)**
-A CNN feature extractor paired with an SVM for handwritten digit recognition.
-
-**[Heart Disease Prediction](https://github.com/tudor-22/heart-disease-prediction-model)**
-A classification model for predicting heart disease from clinical features.
-
-**[Autonomous Car Simulation with ROS 2 and Gazebo](https://github.com/tudor-22/Autonomous-Car-Simulation-with-ROS-2-Gazebo)**
-My bachelor's dissertation: a simulated self-driving car built with ROS 2 and Gazebo.
+<div class="projects-grid">
+  <a class="project-card" href="https://github.com/tudor-22/PrismMLX" target="_blank" rel="noopener">
+    <span class="project-card__media"><img src="/images/projects/PrismMLX.png" alt="PrismMLX" loading="lazy" /></span>
+    <span class="project-card__title">PrismMLX</span>
+    <span class="project-card__meta">MLX inference · 2026</span>
+  </a>
+  <a class="project-card" href="https://github.com/tudor-22/MetalML" target="_blank" rel="noopener">
+    <span class="project-card__media"><img src="/images/projects/MetalML.png" alt="MetalML" loading="lazy" /></span>
+    <span class="project-card__title">MetalML</span>
+    <span class="project-card__meta">scikit-learn on Metal · 2026</span>
+  </a>
+  <a class="project-card" href="https://github.com/tudor-22/Student-Depression-MLP" target="_blank" rel="noopener">
+    <span class="project-card__media"><img src="/images/projects/Student-Depression-MLP.png" alt="Student Depression MLP" loading="lazy" /></span>
+    <span class="project-card__title">Student Depression MLP</span>
+    <span class="project-card__meta">PyTorch · 2026</span>
+  </a>
+  <a class="project-card" href="https://github.com/tudor-22/Hybrid_SVM-CNN_Classifier_For_Handwritten_Digit_Recognition" target="_blank" rel="noopener">
+    <span class="project-card__media"><img src="/images/projects/Hybrid_SVM-CNN_Classifier_For_Handwritten_Digit_Recognition.png" alt="Hybrid SVM-CNN Digits" loading="lazy" /></span>
+    <span class="project-card__title">Hybrid SVM-CNN Digits</span>
+    <span class="project-card__meta">Computer vision · 2025</span>
+  </a>
+  <a class="project-card" href="https://github.com/tudor-22/heart-disease-prediction-model" target="_blank" rel="noopener">
+    <span class="project-card__media"><img src="/images/projects/heart-disease-prediction-model.png" alt="Heart Disease Prediction" loading="lazy" /></span>
+    <span class="project-card__title">Heart Disease Prediction</span>
+    <span class="project-card__meta">Classification · 2025</span>
+  </a>
+  <a class="project-card" href="https://github.com/tudor-22/Autonomous-Car-Simulation-with-ROS-2-Gazebo" target="_blank" rel="noopener">
+    <span class="project-card__media"><img src="/images/projects/Autonomous-Car-Simulation-with-ROS-2-Gazebo.png" alt="Autonomous Car Sim" loading="lazy" /></span>
+    <span class="project-card__title">Autonomous Car Sim</span>
+    <span class="project-card__meta">BSc dissertation · 2025</span>
+  </a>
+</div>
 
 Education
 ======
