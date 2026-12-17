@@ -15,7 +15,7 @@ Experience
 ======
 * **Data Science Expert**, Mercor (current)
 * **Data Scientist**, BRD, Romania (1 year)
-* **Data Science Intern**, UK
+* **Data Science Intern**, Michal Blance, 2022
 
 Education
 ======
