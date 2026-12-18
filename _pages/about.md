@@ -21,7 +21,7 @@ redirect_from:
 
 Hello!
 
-I'm a Data Analyst at [Mercor](https://www.mercor.com), based in London, and I'm studying for an [MSc in Artificial Intelligence](https://www.udacity.com/masters-artificial-intelligence) at the Udacity Institute of AI & Technology x Woolf. Before that I spent a year as a Data Analyst at BRD in Romania and was a Data Analyst Intern at Michal Blance.
+I'm a Data Analyst at [Mercor](https://www.mercor.com), based in London, and I'm studying for an [MSc in Artificial Intelligence](https://www.udacity.com/masters-artificial-intelligence) at the Udacity Institute of AI & Technology x Woolf.
 
 I like building ML that runs fast on real hardware, from GPU-accelerated scikit-learn to local LLM inference on Apple silicon.
 
