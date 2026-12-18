@@ -13,9 +13,9 @@ redirect_from:
 
 Experience
 ======
-* **Applied AI Engineer**, Mercor (current)
-* **AI Engineer**, BRD, Romania (1 year)
-* **AI Engineer Intern**, Michal Blance, 2022
+* **Data Analyst**, Mercor (current)
+* **Data Analyst**, BRD, Romania (1 year)
+* **Data Analyst Intern**, Michal Blance, 2022
 
 Education
 ======
