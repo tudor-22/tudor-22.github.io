@@ -13,7 +13,7 @@ redirect_from:
 
 Experience
 ======
-* **iOS Engineer**, Mercor (current)
+* **Applied AI Engineer**, Mercor (current)
 * **AI Engineer**, BRD, Romania (1 year)
 * **AI Engineer Intern**, Michal Blance, 2022
 
@@ -25,10 +25,9 @@ Education
 
 Skills
 ======
-* Swift, SwiftUI, Xcode, App Store
 * Python, PyTorch, scikit-learn, SQL
 * Statistics, machine learning, deep learning
-* Core ML, MLX and Metal on Apple silicon
+* MLX and Metal on Apple silicon
 
 Certifications
 ======

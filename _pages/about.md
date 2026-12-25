@@ -21,11 +21,11 @@ redirect_from:
 
 Hello!
 
-I'm an iOS Engineer at [Mercor](https://www.mercor.com), based in London, and I'm studying for an [MSc in Artificial Intelligence](https://www.udacity.com/masters-artificial-intelligence) at the Udacity Institute of AI & Technology x Woolf.
+I'm an Applied AI Engineer at [Mercor](https://www.mercor.com), based in London, and I'm studying for an [MSc in Artificial Intelligence](https://www.udacity.com/masters-artificial-intelligence) at the Udacity Institute of AI & Technology x Woolf.
 
-I build private, on-device AI apps for iPhone and Mac with Swift and SwiftUI, and I'm building my own app studio. My apps are on the [App Store](https://apps.apple.com/developer/id1842725287).
+I like building ML that runs fast on real hardware, from GPU-accelerated scikit-learn to local LLM inference on Apple silicon.
 
-Featured projects
+Featured ML projects
 ======
 
 <div class="projects-grid">
