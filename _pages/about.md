@@ -78,5 +78,5 @@ Education
 
 Certifications
 ======
-* [IBM Data Science Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-science) (Coursera)
+* [IBM Generative AI Engineering Professional Certificate](https://www.coursera.org/professional-certificates/ibm-generative-ai-engineering) (Coursera)
 * [Advanced Deep Learning with PyTorch](https://www.coursera.org/learn/advanced-deep-learning-with-pytorch) (Coursera)

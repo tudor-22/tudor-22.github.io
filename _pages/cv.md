@@ -31,5 +31,5 @@ Skills
 
 Certifications
 ======
-* IBM Data Science Professional Certificate (Coursera)
+* IBM Generative AI Engineering Professional Certificate (Coursera)
 * Advanced Deep Learning with PyTorch (Coursera)
