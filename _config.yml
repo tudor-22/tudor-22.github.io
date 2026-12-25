@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Iustin Tudor"
 title_separator          : "-"
 name                     : &name "Iustin Tudor"
-description              : &description "Iustin Tudor, applied AI engineer in London"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Iustin Tudor, AI/ML engineer in London"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://tudor-22.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Iustin Tudor"
   pronouns         : # example: "she/her"  
-  bio              : "Applied AI Engineer at Mercor"
+  bio              : "AI/ML Engineer at Mercor"
   location         : "London, UK"
   employer         : 
   uri              :
